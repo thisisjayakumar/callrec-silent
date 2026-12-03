@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">CallRec</string>
+
+    <!-- Main UI -->
+    <string name="recordings_count_zero">0 rec</string>
+    <string name="recordings_count_fmt">%d rec</string>
+    <string name="empty_title">No recordings yet</string>
+    <string name="empty_subtitle">Cellular calls record automatically. Put calls on speaker to capture both sides clearly.</string>
+    <string name="unknown_number">(unknown)</string>
+    <string name="settings_cd">Settings</string>
+    <string name="recording_dot_cd">Recording status</string>
+    <string name="permission_banner_missing">Missing permissions — tap to fix</string>
+
+    <!-- Row menu & playback -->
+    <string name="action_play">Play</string>
+    <string name="action_share">Share</string>
+    <string name="action_share_encrypted">Share encrypted (.enc)</string>
+    <string name="action_rename">Rename</string>
+    <string name="action_delete">Delete</string>
+    <string name="rename_title">Rename label</string>
+    <string name="rename_hint">Caller name or note</string>
+    <string name="delete_confirm_title">Delete recording?</string>
+    <string name="delete_confirm_msg">This permanently deletes the audio file and its entry.</string>
+    <string name="delete_all_title">Delete all recordings?</string>
+    <string name="delete_all_msg">All stored recordings and database entries will be permanently erased.</string>
+    <string name="player_stop">Stop</string>
+    <string name="player_pause">Pause</string>
+    <string name="player_resume">Resume</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Settings</string>
+    <string name="setting_encryption">Encrypt recordings at rest</string>
+    <string name="setting_encryption_desc">AES-256-GCM with device Keystore key (new recordings)</string>
+    <string name="setting_speaker_prompt">Speaker prompt during calls</string>
+    <string name="setting_speaker_prompt_desc">Show notification action &amp; overlay chip when speaker is off</string>
+    <string name="setting_number_filename">Include number in filename</string>
+    <string name="setting_number_filename_desc">Disabled by default for file-listing privacy</string>
+    <string name="setting_auto_delete">Auto-delete old recordings</string>
+    <string name="setting_export_bundle">Export decrypted archive</string>
+    <string name="setting_delete_all">Delete all recordings</string>
+    <string name="setting_device_setup">Realme / OEM background setup</string>
+    <string name="setting_about">About &amp; Permissions</string>
+
+    <!-- Onboarding -->
+    <string name="onboard_step_fmt">Step %1$d of 4</string>
+    <string name="onboard_next">Continue</string>
+    <string name="onboard_back">Back</string>
+    <string name="onboard_finish">Open CallRec</string>
+
+    <string name="onboard_1_title">Private local call recording</string>
+    <string name="onboard_1_body">CallRec records cellular calls locally on your phone with zero internet access and zero background drain.\n\n• Encrypted at rest by default (AES-256-GCM).\n• No cloud, no analytics, no network permission.\n• A red-dot notification and Android\'s mic dot stay visible while recording.</string>
+
+    <string name="onboard_2_title">The speaker habit</string>
+    <string name="onboard_2_body">Normal Android 15 apps cannot tap internal call audio directly. To capture both voices clearly, tap Speaker during calls.\n\nCallRec checks your audio route and reminds you if speaker is off. Even without speaker, your own voice is still saved and marked.</string>
+
+    <string name="onboard_3_title">Permissions needed</string>
+    <string name="onboard_3_body">CallRec asks only for what call recording requires:\n\n• Microphone — capture call audio\n• Phone state — detect ringing, active, and ended calls\n• Call log — attach caller number/name (optional)\n• Notifications — show the required active-recording indicator\n• Overlay (optional) — floating \"Tap Speaker\" chip during calls</string>
+    <string name="onboard_3_grant">Grant required permissions</string>
+    <string name="onboard_3_overlay">Allow optional Speaker overlay</string>
+
+    <string name="onboard_4_title">Device setup (Realme UI / OEM)</string>
+    <string name="onboard_4_body">Realme UI aggressively kills background apps, which can prevent CallRec from starting on incoming calls.\n\nEnable both on your phone:\n1. Settings → Apps → App management → CallRec → Battery usage → Allow background activity (and Allow auto-launch).\n2. Exempt CallRec from Battery optimization / Battery saver.\n\nApp survives reboots automatically once enabled.</string>
+    <string name="onboard_4_battery">Open Battery optimization settings</string>
+    <string name="onboard_4_appinfo">Open CallRec App Info</string>
+
+    <!-- Notification & overlay -->
+    <string name="notif_channel_recording">Call Recording</string>
+    <string name="notif_channel_alerts">CallRec Alerts</string>
+    <string name="notif_recording_title">CallRec — Recording</string>
+    <string name="notif_recording_speaker_on">Speaker active — capturing both sides</string>
+    <string name="notif_recording_speaker_off">Speaker off — tap to open call &amp; enable speaker</string>
+    <string name="notif_action_speaker">Tap to enable speaker</string>
+    <string name="notif_action_stop">Stop</string>
+    <string name="notif_low_storage_title">CallRec paused — low storage</string>
+    <string name="notif_low_storage_body">Less than 50 MB free. Existing recordings are kept.</string>
+    <string name="notif_perm_revoked_title">Recording stopped</string>
+    <string name="notif_perm_revoked_body">Microphone permission was revoked during the call.</string>
+    <string name="notif_tap_to_record_title">Call active — tap to start CallRec</string>
+    <string name="notif_tap_to_record_body">Android blocked background mic start. Tap to begin recording.</string>
+    <string name="overlay_speaker_label">Tap Speaker for both voices</string>
+
+    <!-- Uninstall / export warning -->
+    <string name="uninstall_warning_title">Before uninstalling or clearing data</string>
+    <string name="uninstall_warning_body">Encrypted recordings use a device Keystore key tied to this app install. Uninstalling or clearing app data permanently destroys access to encrypted files. Export a decrypted copy first if you want to keep them.</string>
+</resources>
