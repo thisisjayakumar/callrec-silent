@@ -39,7 +39,10 @@ jobs:
           java-version: "17"
 
       - name: Set up Android SDK
-        uses: android-actions/setup-android@v3
+        uses: android-actions/setup-android@v4.0.4
+        with:
+          # Do not install the deprecated `tools` package (removed by Google).
+          packages: "platform-tools"
 
       - name: Install Android SDK 35 & Build Tools
         run: |
